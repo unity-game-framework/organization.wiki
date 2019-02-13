@@ -1,1 +1,1 @@
-Welcome to the com.ugf.documentation wiki!
+Welcome to the UGF.Documentation wiki!
