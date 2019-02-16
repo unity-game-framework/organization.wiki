@@ -1,3 +1,5 @@
+[< Home](Home)
+
 This guide explains how to install any package from the **UGF** registry.
 
 # Scoped registry
