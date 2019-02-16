@@ -1,1 +1,1 @@
-> Unity Game Framework | Copyright 2019
+Unity Game Framework | Copyright 2019
