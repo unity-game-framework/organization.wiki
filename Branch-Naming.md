@@ -2,10 +2,6 @@
 
 Branch naming convention for all **UGF** repositories with packages.
 
-# Groups
-
-All branches use slash separated name for groups.
-
 # Names
 - `develop-<short summary>`: used for branches that contains work in progress changes (features, experimental).
 - `issue-<issue id>`: used for branches that contains changes that resolve **Issue**.
