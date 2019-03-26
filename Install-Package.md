@@ -10,7 +10,7 @@ This guide explains how to install any package from the **UGF** registry.
 
 In order to use packages from the scoped registry, you must to define `scopedRegistries` in the `manifest.json` of the project.
 
-```
+```json
 {
   "dependencies": {
     "com.unity.package-manager-ui": "2.0.3",
@@ -42,7 +42,7 @@ In order to install specified package to the project, add name and version of th
 
 Example how to install `com.ugf.test-a` package with version `0.0.0-preview` from the `dev` registry.
 
-```
+```json
 {
   "dependencies": {
     "com.ugf.test-a": "0.0.0-preview",
