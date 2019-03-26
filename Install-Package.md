@@ -15,8 +15,7 @@ In order to use packages from the scoped registry, you must to define `scopedReg
   "dependencies": {
     "com.unity.package-manager-ui": "2.0.3",
     "com.unity.modules.ai": "1.0.0",
-    "com.unity.modules.animation": "1.0.0",
-    ....
+    "com.unity.modules.animation": "1.0.0"
   },
   "scopedRegistries": [
     {
@@ -48,8 +47,7 @@ Example how to install `com.ugf.test-a` package with version `0.0.0-preview` fro
     "com.ugf.test-a": "0.0.0-preview",
     "com.unity.package-manager-ui": "2.0.3",
     "com.unity.modules.ai": "1.0.0",
-    "com.unity.modules.animation": "1.0.0",
-    ....
+    "com.unity.modules.animation": "1.0.0"
   },
   "scopedRegistries": [
     {
