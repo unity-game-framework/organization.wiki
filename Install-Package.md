@@ -37,9 +37,11 @@ In order to use packages from the scoped registry, you must to define `scopedReg
 
 # Install Package
 
-In order to install specified package to the project, add name and version of the package in the `manifest.json` of the project.
+In order to install package to the project, add name and version of package in the `manifest.json` of the project.
 
 Example how to install `com.ugf.test-a` package with version `0.0.0-preview` from the `dev` registry.
+
+> Note: also its available to install from `Unity Package Manager UI`.
 
 ```json
 {
