@@ -11,7 +11,7 @@
 The stable repository contains a stable versions of the packages.
 
 ## Develop
-The develop repository contains the stable and preview versions of the packages, and a experimental packages.
+The develop repository contains the stable and preview versions of the packages, and experimental packages.
 
 > Note: a stable versions of the packages the same as in stable repository.
 
