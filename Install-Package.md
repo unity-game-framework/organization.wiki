@@ -3,11 +3,9 @@
 This guide explains how to install any package from the **UGF** registry.
 
 # Scoped registry
-
 **Unity Package Manager** from the version `2018.3` and above supports the scoped registries.
 
 # Manifest
-
 In order to use packages from the scoped registry, you must to define `scopedRegistries` in the `manifest.json` of the project.
 
 ```json
@@ -36,7 +34,6 @@ In order to use packages from the scoped registry, you must to define `scopedReg
 > Note: using the both registry **stable** and **dev** at the same time not available.
 
 # Install Package
-
 In order to install package to the project, add name and version of package in the `manifest.json` of the project.
 
 Example how to install `com.ugf.test-a` package with version `0.0.0-preview` from the `dev` registry.
