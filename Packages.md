@@ -1,0 +1,34 @@
+[< Home](Home)
+
+A list of all packages of **Unity Game Framework**.
+
+# Stable
+A list of stable and preview packages ready to use.
+
+A packages marked with `preview` available in **Develop** repository only.
+(see about repositories: [Registry](Registry))
+
+ - [UGF.Assemblies](https://github.com/unity-game-framework/ugf-assemblies)
+ - [UGF.Builder](https://github.com/unity-game-framework/ugf-builder)
+ - [UGF.Code.Analysis](https://github.com/unity-game-framework/ugf-code-analysis)
+ - [UGF.Code.Generate](https://github.com/unity-game-framework/ugf-code-generate)
+ - [UGF.Data](https://github.com/unity-game-framework/ugf-data) `preview`
+ - [UGF.Factory](https://github.com/unity-game-framework/ugf-factory)
+ - [UGF.Initialize](https://github.com/unity-game-framework/ugf-initialize) `preview`
+ - [UGF.Instance](https://github.com/unity-game-framework/ugf-instance)
+ - [UGF.Logs](https://github.com/unity-game-framework/ugf-logs) `preview`
+ - [UGF.Math](https://github.com/unity-game-framework/ugf-math)
+ - [UGF.Messages](https://github.com/unity-game-framework/ugf-messages)
+ - [UGF.Pool](https://github.com/unity-game-framework/ugf-pool)
+ - [UGF.StringCache](https://github.com/unity-game-framework/ugf-stringcache)
+ - [UGF.Time](https://github.com/unity-game-framework/ugf-time) `preview`
+ - [UGF.Types](https://github.com/unity-game-framework/ugf-types)
+ - [UGF.Update](https://github.com/unity-game-framework/ugf-update) `preview`
+
+# Deprecated
+A list of deprecated packages not recommended to use.
+
+> Note that this packages will be displayed as regular packages in `Unity Package Manager UI` for now.
+
+ - [UGF.Code.Extensions](https://github.com/unity-game-framework/ugf-code-extensions)
+ - [UGF.Utf8Json](https://github.com/unity-game-framework/ugf-utf8json)
