@@ -8,6 +8,7 @@ A list of stable and preview packages ready to use.
 A packages marked with `preview` available in **Develop** repository only.
 (see about repositories: [Registry](Registry))
 
+ - [UGF.Application](https://github.com/unity-game-framework/ugf-application) `preview`
  - [UGF.Assemblies](https://github.com/unity-game-framework/ugf-assemblies)
  - [UGF.Builder](https://github.com/unity-game-framework/ugf-builder)
  - [UGF.Code.Analysis](https://github.com/unity-game-framework/ugf-code-analysis)
