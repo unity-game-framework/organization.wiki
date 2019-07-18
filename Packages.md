@@ -21,6 +21,7 @@ A packages marked with `preview` available in **Develop** repository only.
  - [UGF.Math](https://github.com/unity-game-framework/ugf-math)
  - [UGF.Messages](https://github.com/unity-game-framework/ugf-messages)
  - [UGF.Pool](https://github.com/unity-game-framework/ugf-pool)
+ - [UGF.Serialize](https://github.com/unity-game-framework/ugf-serialize) `preview`
  - [UGF.StringCache](https://github.com/unity-game-framework/ugf-stringcache)
  - [UGF.Time](https://github.com/unity-game-framework/ugf-time) `preview`
  - [UGF.Types](https://github.com/unity-game-framework/ugf-types)
