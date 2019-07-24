@@ -23,6 +23,7 @@ A packages marked with `preview` available in **Develop** repository only.
  - [UGF.Messages](https://github.com/unity-game-framework/ugf-messages)
  - [UGF.Mvc](https://github.com/unity-game-framework/ugf-mvc) `preview`
  - [UGF.Pool](https://github.com/unity-game-framework/ugf-pool)
+ - [UGF.Property](https://github.com/unity-game-framework/ugf-property) `preview`
  - [UGF.Serialize](https://github.com/unity-game-framework/ugf-serialize) `preview`
  - [UGF.StringCache](https://github.com/unity-game-framework/ugf-stringcache)
  - [UGF.Time](https://github.com/unity-game-framework/ugf-time) `preview`
