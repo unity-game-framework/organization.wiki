@@ -12,6 +12,7 @@ A packages marked with `preview` available in **Develop** repository only.
  - [UGF.Assemblies](https://github.com/unity-game-framework/ugf-assemblies)
  - [UGF.Builder](https://github.com/unity-game-framework/ugf-builder)
  - [UGF.Code.Analysis](https://github.com/unity-game-framework/ugf-code-analysis)
+   <br/>Provides access to Microsoft Roslyn Code Analysis libraries and additional extensions.
  - [UGF.Code.Generate](https://github.com/unity-game-framework/ugf-code-generate)
  - [UGF.Data](https://github.com/unity-game-framework/ugf-data) `preview`
  - [UGF.Description](https://github.com/unity-game-framework/ugf-description) `preview`
