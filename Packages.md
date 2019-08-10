@@ -32,6 +32,8 @@ A packages marked with `preview` available in **Develop** repository only.
  - [UGF.Time](https://github.com/unity-game-framework/ugf-time) `preview`
  - [UGF.Types](https://github.com/unity-game-framework/ugf-types)
  - [UGF.Update](https://github.com/unity-game-framework/ugf-update) `preview`
+ - [UGF.Utf8Json](https://github.com/unity-game-framework/ugf-utf8json) `preview`
+   <br/>Runtime and Editor integration of the [Utf8Json](https://github.com/neuecc/Utf8Json) (`1.3.7`) with AOT support only.
 
 # Deprecated
 A list of deprecated packages not recommended to use.
@@ -39,4 +41,3 @@ A list of deprecated packages not recommended to use.
 > Note that this packages will be displayed as regular packages in `Unity Package Manager UI` for now.
 
  - [UGF.Code.Extensions](https://github.com/unity-game-framework/ugf-code-extensions)
- - [UGF.Utf8Json](https://github.com/unity-game-framework/ugf-utf8json)
