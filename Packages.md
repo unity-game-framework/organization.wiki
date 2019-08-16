@@ -26,6 +26,7 @@ A packages marked with `preview` available in **Develop** repository only.
  - [UGF.Mvc](https://github.com/unity-game-framework/ugf-mvc) `preview`
  - [UGF.Pool](https://github.com/unity-game-framework/ugf-pool)
  - [UGF.Property](https://github.com/unity-game-framework/ugf-property) `preview`
+   <br/>Provides property structure as value wrapper with access track and control.
  - [UGF.Serialize](https://github.com/unity-game-framework/ugf-serialize) `preview`
    <br/>Provides base interface for serialization.
  - [UGF.StringCache](https://github.com/unity-game-framework/ugf-stringcache)
