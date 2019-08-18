@@ -5,8 +5,7 @@ A list of all packages of **Unity Game Framework**.
 # Stable
 A list of stable and preview packages ready to use.
 
-A packages marked with `preview` available in **Develop** repository only.
-(see about repositories: [Registry](Registry))
+A packages marked with `preview` available in **Develop** repository only. (about repositories: [Registry](Registry))
 
  - [UGF.Application](https://github.com/unity-game-framework/ugf-application) `preview`
  - [UGF.Assemblies](https://github.com/unity-game-framework/ugf-assemblies)
@@ -21,8 +20,9 @@ A packages marked with `preview` available in **Develop** repository only.
  - [UGF.Initialize](https://github.com/unity-game-framework/ugf-initialize) `preview`
  - [UGF.Instance](https://github.com/unity-game-framework/ugf-instance)
  - [UGF.Logs](https://github.com/unity-game-framework/ugf-logs) `preview`
+   <br/>Provides conditional compiled logs.
  - [UGF.Math](https://github.com/unity-game-framework/ugf-math)
- - [UGF.Messages](https://github.com/unity-game-framework/ugf-messages)
+ - [UGF.Messages](https://github.com/unity-game-framework/ugf-messages) `preview`
  - [UGF.Mvc](https://github.com/unity-game-framework/ugf-mvc) `preview`
  - [UGF.Pool](https://github.com/unity-game-framework/ugf-pool)
  - [UGF.Property](https://github.com/unity-game-framework/ugf-property) `preview`
