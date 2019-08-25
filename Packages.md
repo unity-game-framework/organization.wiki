@@ -19,6 +19,8 @@ A packages marked with `preview` available in **Develop** repository only. (abou
  - [UGF.Factory](https://github.com/unity-game-framework/ugf-factory)
  - [UGF.Initialize](https://github.com/unity-game-framework/ugf-initialize) `preview`
  - [UGF.Instance](https://github.com/unity-game-framework/ugf-instance)
+ - [UGF.Json](https://github.com/unity-game-framework/ugf-json) `preview`
+   <br/>Provides Json parsing into structured data.
  - [UGF.Logs](https://github.com/unity-game-framework/ugf-logs)
    <br/>Provides conditional compiled logs.
  - [UGF.Math](https://github.com/unity-game-framework/ugf-math)
