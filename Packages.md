@@ -1,6 +1,6 @@
 [< Home](Home)
 
-A list of all packages of **Unity Game Framework**.
+A list of all **Unity Game Framework** packages.
 
 # Stable
 A list of stable and preview packages ready to use.
