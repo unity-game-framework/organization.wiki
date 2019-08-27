@@ -2,7 +2,12 @@
 
 A list of all **Unity Game Framework** packages.
 
-# Stable and Preview
+# Projects
+A list of projects.
+
+ - [UGF.Kernel](https://github.com/unity-game-framework/ugf-kernel) `preview`
+
+# Packages
 A list of stable and preview packages ready to use.
 
 A packages marked with `preview` available in **Develop** repository only. (about repositories: [Registry](Registry))
