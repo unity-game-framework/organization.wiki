@@ -2,7 +2,7 @@
 
 A list of all **Unity Game Framework** packages.
 
-# Packages
+# Stable and Preview
 A list of stable and preview packages ready to use.
 
 A packages marked with `preview` available in **Develop** repository only. (about repositories: [Registry](Registry))
