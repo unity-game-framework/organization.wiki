@@ -23,7 +23,7 @@ A packages marked with `preview` available in **Develop** repository only. (abou
  - [UGF.Data](https://github.com/unity-game-framework/ugf-data) `preview`
  - [UGF.Description](https://github.com/unity-game-framework/ugf-description) `preview`
  - [UGF.Factory](https://github.com/unity-game-framework/ugf-factory)
- - [UGF.Initialize](https://github.com/unity-game-framework/ugf-initialize) `preview`
+ - [UGF.Initialize](https://github.com/unity-game-framework/ugf-initialize)
    <br/>Used to implement initialize pattern.
  - [UGF.Instance](https://github.com/unity-game-framework/ugf-instance)
  - [UGF.Json](https://github.com/unity-game-framework/ugf-json) `preview`
