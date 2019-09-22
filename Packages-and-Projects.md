@@ -24,7 +24,7 @@ A packages marked with `preview` available in **Develop** repository only. (abou
    <br/>Provides utilities to implement custom `ProjectSettings` or `Preferences`, for editor or runtime.
  - [UGF.Data](https://github.com/unity-game-framework/ugf-data) `preview`
  - [UGF.Description](https://github.com/unity-game-framework/ugf-description) `preview`
- - [UGF.Factory](https://github.com/unity-game-framework/ugf-factory)
+ - [UGF.Factory](https://github.com/unity-game-framework/ugf-factory) `preview`
    <br/>Provides utilities to work with factories.
  - [UGF.Initialize](https://github.com/unity-game-framework/ugf-initialize)
    <br/>Used to implement initialize pattern.
