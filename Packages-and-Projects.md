@@ -42,6 +42,7 @@ A packages marked with `preview` available in **Develop** repository only. (abou
  - [UGF.Serialize](https://github.com/unity-game-framework/ugf-serialize) `preview`
    <br/>Provides base interface for serialization.
  - [UGF.StringCache](https://github.com/unity-game-framework/ugf-stringcache)
+ - [UGF.Testing](https://github.com/unity-game-framework/ugf-testing) `preview`
  - [UGF.Time](https://github.com/unity-game-framework/ugf-time) `preview`
  - [UGF.Types](https://github.com/unity-game-framework/ugf-types)
  - [UGF.Update](https://github.com/unity-game-framework/ugf-update) `preview`
