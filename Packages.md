@@ -9,6 +9,9 @@ Packages marked with `preview` available in `dev` repository only. (about regist
 
 ## Modules
  - [UGF.Module](https://github.com/unity-game-framework/ugf-module) `preview`
+ - [UGF.Module.Assets](https://github.com/unity-game-framework/ugf-module-assets) `preview`
+ - [UGF.Module.Scenes](https://github.com/unity-game-framework/ugf-module-scenes) `preview`
+ - [UGF.Module.Unity](https://github.com/unity-game-framework/ugf-module-unity) `preview`
 
 ## Unity
  - [UGF.Description](https://github.com/unity-game-framework/ugf-description) `preview`
