@@ -19,10 +19,11 @@ Packages marked with `preview` available in `dev` repository only. (about regist
  - [UGF.Module.Update](https://github.com/unity-game-framework/ugf-module-update) `preview`
 
 ## Unity
- - [UGF.Description](https://github.com/unity-game-framework/ugf-description) `preview`
  - [UGF.Coroutines](https://github.com/unity-game-framework/ugf-coroutines) `preview`
  - [UGF.CustomSettings](https://github.com/unity-game-framework/ugf-customsettings)
    <br/>Provides utilities to implement custom `ProjectSettings` or `Preferences`, for editor or runtime.
+ - [UGF.Description](https://github.com/unity-game-framework/ugf-description) `preview`
+ - [UGF.EditorTools](https://github.com/unity-game-framework/ugf-editortools) `preview`
  - [UGF.Messages](https://github.com/unity-game-framework/ugf-messages) `preview`
  - [UGF.Logs](https://github.com/unity-game-framework/ugf-logs)
    <br/>Provides conditional compiled logs.
