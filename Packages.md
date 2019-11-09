@@ -51,7 +51,8 @@ Packages marked with `preview` available in `dev` repository only. (about regist
    <br/>Provides base interface for serialization.
  - [UGF.StringCache](https://github.com/unity-game-framework/ugf-stringcache)
  - [UGF.Time](https://github.com/unity-game-framework/ugf-time) `preview`
- - [UGF.Types](https://github.com/unity-game-framework/ugf-types)
+ - [UGF.Types](https://github.com/unity-game-framework/ugf-types) `preview`
+   <br/>Provides utilities to work with type search and manage.
 
 ## Testing
  - [UGF.Testing](https://github.com/unity-game-framework/ugf-testing) `preview`
