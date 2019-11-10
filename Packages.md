@@ -61,7 +61,7 @@ Packages marked with `preview` available in `dev` repository only. (about regist
 ## Third Party
  - [UGF.Code.Analysis](https://github.com/unity-game-framework/ugf-code-analysis)
    <br/>Provides access to Microsoft Roslyn Code Analysis libraries and additional extensions.
- - [UGF.Code.Generate](https://github.com/unity-game-framework/ugf-code-generate)
+ - [UGF.Code.Generate](https://github.com/unity-game-framework/ugf-code-generate) `preview`
    <br/>Provides utilities to work with code generating.
  - [UGF.Utf8Json](https://github.com/unity-game-framework/ugf-utf8json) `preview`
    <br/>Runtime and Editor integration of the [Utf8Json](https://github.com/neuecc/Utf8Json) (`1.3.7`) with AOT support only.
