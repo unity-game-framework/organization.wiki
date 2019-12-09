@@ -5,8 +5,6 @@ A list of all **Unity Game Framework** packages.
 Packages marked with `preview` available in `dev` repository only. (about registries: [Registries](registries.md))
 
 ## Modules
- - [UGF.Kernel](https://github.com/unity-game-framework/ugf-kernel) `preview`
- - [UGF.Module](https://github.com/unity-game-framework/ugf-module) `preview`
  - [UGF.Module.Addressable](https://github.com/unity-game-framework/ugf-module-addressable) `preview`
  - [UGF.Module.Coroutines](https://github.com/unity-game-framework/ugf-module-coroutines) `preview`
  - [UGF.Module.Assets](https://github.com/unity-game-framework/ugf-module-assets) `preview`
@@ -70,7 +68,8 @@ Packages marked with `preview` available in `dev` repository only. (about regist
  - [UGF.Data](https://github.com/unity-game-framework/ugf-data) `preview`
 
 ## Deprecated
-A list of deprecated packages not recommended to use.
+ - [UGF.Kernel](https://github.com/unity-game-framework/ugf-kernel) `preview`
+ - [UGF.Module](https://github.com/unity-game-framework/ugf-module) `preview`
 
 > Note that this packages will be displayed as regular packages in `Unity Package Manager UI` for now.
 
