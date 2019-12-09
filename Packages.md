@@ -68,9 +68,6 @@ Packages marked with `preview` available in `dev` repository only. (about regist
  - [UGF.Data](https://github.com/unity-game-framework/ugf-data) `preview`
 
 ## Deprecated
+ - [UGF.Code.Extensions](https://github.com/unity-game-framework/ugf-code-extensions)
  - [UGF.Kernel](https://github.com/unity-game-framework/ugf-kernel) `preview`
  - [UGF.Module](https://github.com/unity-game-framework/ugf-module) `preview`
-
-> Note that this packages will be displayed as regular packages in `Unity Package Manager UI` for now.
-
- - [UGF.Code.Extensions](https://github.com/unity-game-framework/ugf-code-extensions)
