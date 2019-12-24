@@ -33,6 +33,8 @@ Packages marked with `preview` available in `dev` repository only. (about regist
    <br/>The entry point of the game.
  - [UGF.Assemblies](https://github.com/unity-game-framework/ugf-assemblies)
  - [UGF.Builder](https://github.com/unity-game-framework/ugf-builder)
+ - [UGF.Csv](https://github.com/unity-game-framework/ugf-csv) `preview`
+   <br/>Runtime integration of the [CsvHelper](https://github.com/JoshClose/CsvHelper) (`12.2.1`).
  - [UGF.Factory](https://github.com/unity-game-framework/ugf-factory) `preview`
    <br/>Provides utilities to work with factories.
  - [UGF.Initialize](https://github.com/unity-game-framework/ugf-initialize)
