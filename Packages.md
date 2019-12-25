@@ -26,15 +26,14 @@ Packages marked with `preview` available in `dev` repository only. (about regist
  - [UGF.Logs](https://github.com/unity-game-framework/ugf-logs)
    <br/>Provides conditional compiled logs.
  - [UGF.Update](https://github.com/unity-game-framework/ugf-update) `preview`
-   <br/>Provides utilities to work with PlayerLoop and collections to manager updates.
+   <br/>Provides utilities to work with PlayerLoop and collections to manage updates.
 
 ## Utilities
  - [UGF.Application](https://github.com/unity-game-framework/ugf-application)
    <br/>The entry point of the game.
  - [UGF.Assemblies](https://github.com/unity-game-framework/ugf-assemblies)
  - [UGF.Builder](https://github.com/unity-game-framework/ugf-builder)
- - [UGF.Csv](https://github.com/unity-game-framework/ugf-csv) `preview`
-   <br/>Runtime integration of the [CsvHelper](https://github.com/JoshClose/CsvHelper) (`12.2.1`).
+ - [UGF.Data](https://github.com/unity-game-framework/ugf-data) `preview`
  - [UGF.Factory](https://github.com/unity-game-framework/ugf-factory) `preview`
    <br/>Provides utilities to work with factories.
  - [UGF.Initialize](https://github.com/unity-game-framework/ugf-initialize)
@@ -59,15 +58,14 @@ Packages marked with `preview` available in `dev` repository only. (about regist
    <br/>Provides utilities for testing with Unity Test Runner.
 
 ## Third Party
+ - [UGF.Csv](https://github.com/unity-game-framework/ugf-csv) `preview`
+   <br/>Runtime integration of the [CsvHelper](https://github.com/JoshClose/CsvHelper) (`12.2.1`).
  - [UGF.Code.Analysis](https://github.com/unity-game-framework/ugf-code-analysis)
    <br/>Provides access to Microsoft Roslyn Code Analysis libraries and additional extensions.
  - [UGF.Code.Generate](https://github.com/unity-game-framework/ugf-code-generate) `preview`
    <br/>Provides utilities to work with code generating.
  - [UGF.Utf8Json](https://github.com/unity-game-framework/ugf-utf8json) `preview`
    <br/>Runtime and Editor integration of the [Utf8Json](https://github.com/neuecc/Utf8Json) (`1.3.7`) with AOT support only.
-
-## Other
- - [UGF.Data](https://github.com/unity-game-framework/ugf-data) `preview`
 
 ## Deprecated
  - [UGF.Code.Extensions](https://github.com/unity-game-framework/ugf-code-extensions)
