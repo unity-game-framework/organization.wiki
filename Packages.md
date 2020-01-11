@@ -5,7 +5,7 @@ A list of all **Unity Game Framework** packages.
 Packages marked with `preview` available in `dev` repository only. (about registries: [Registries](registries.md))
 
 ## Featured
- - [UGF.Application](https://github.com/unity-game-framework/ugf-application) `preview` <br/>The entry point of the game.
+ - [UGF.Application](https://github.com/unity-game-framework/ugf-application) `preview` <br/>The entry point of the application.
  - [UGF.AssetPipeline](https://github.com/unity-game-framework/ugf-assetpipeline) `preview`
  - [UGF.Code.Analysis](https://github.com/unity-game-framework/ugf-code-analysis) <br/>Provides access to Microsoft Roslyn Code Analysis libraries and additional extensions.
  - [UGF.Code.Generate](https://github.com/unity-game-framework/ugf-code-generate) `preview` <br/>Provides utilities to work with code generating.
