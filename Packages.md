@@ -27,6 +27,7 @@ Packages marked with `preview` available in `dev` repository only. (about regist
  - [UGF.Builder](https://github.com/unity-game-framework/ugf-builder)
  - [UGF.Coroutines](https://github.com/unity-game-framework/ugf-coroutines) `preview`
  - [UGF.Data](https://github.com/unity-game-framework/ugf-data) `preview`
+ - [UGF.Elements](https://github.com/unity-game-framework/ugf-elements) `preview`
  - [UGF.Factory](https://github.com/unity-game-framework/ugf-factory) `preview` <br/>Provides utilities to work with factories.
  - [UGF.Instance](https://github.com/unity-game-framework/ugf-instance)
  - [UGF.JsonNet](https://github.com/unity-game-framework/ugf-jsonnet) `preview`
