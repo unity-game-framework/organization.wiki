@@ -12,9 +12,6 @@ Example how to setup registry of the **Unity Game Framework** in project using *
 
 ```json
 {
-  "dependencies": {
-    "com.unity.package-manager-ui": "2.2.0"
-  },
   "scopedRegistries": [
     {
       "name": "Unity Game Framework",
