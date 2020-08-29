@@ -1,3 +1,5 @@
+> This **Wiki** is deprecated, follow to current documentation here: https://github.com/unity-game-framework/organization.
+
 [< Home](Home)
 
 **Unity Game Framework** use custom registry to store packages.
