@@ -1,3 +1,5 @@
+> This **Wiki** is deprecated, follow to current documentation here: https://github.com/unity-game-framework/organization.
+
 [< Home](Home)
 
 This guide explains how to install any package from the **UGF** registry.
