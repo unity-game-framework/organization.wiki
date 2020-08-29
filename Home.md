@@ -1,3 +1,5 @@
+> This **Wiki** is deprecated, follow to current documentation here: https://github.com/unity-game-framework/organization.
+
 Welcome to the UGF.Documentation wiki!
 
 # About
